@@ -4,4 +4,5 @@ WORKDIR /app
 COPY promote_night3.py /app/promote_night3.py
 COPY plan_night3.json /app/plan_night3.json
 COPY run_night3_promote.sh /app/run_night3_promote.sh
+COPY run_night3_promote_gated.sh /app/run_night3_promote_gated.sh
 CMD ["sleep", "infinity"]
